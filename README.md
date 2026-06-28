@@ -1,2 +1,3 @@
 # lua-games
-Repo focus on create minigames like sudoku or minesweeper to learn how to code on Lua
+
+A small Lua learning repository for building simple mini-games, such as Sudoku and Minesweeper.
